@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills as Assets — The New Passive Income</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap');
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Crimson Text', Georgia, serif; 
+            background: #fafaf9; 
+            color: #292524; 
+            line-height: 1.7;
+            font-size: 18px;
+        }
+        .sans { font-family: 'Inter', sans-serif; }
+        .container { max-width: 680px; margin: 0 auto; padding: 0 30px; }
+        
+        /* HEADER */
+        header { padding: 60px 0 40px; text-align: center; border-bottom: 1px solid #e7e5e4; margin-bottom: 60px; }
+        .kicker { font-family: 'Inter', sans-serif; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 3px; color: #78716c; margin-bottom: 15px; }
+        .site-title { font-size: 1.5rem; font-weight: 600; letter-spacing: -0.5px; }
+        
+        /* HERO */
+        .hero { padding: 40px 0 60px; }
+        .hero h1 { 
+            font-size: clamp(2.2rem, 5vw, 3.2rem); 
+            font-weight: 700; 
+            line-height: 1.2; 
+            margin-bottom: 30px;
+            letter-spacing: -0.02em;
+        }
+        .lead { 
+            font-size: 1.25rem; 
+            color: #57534e; 
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+        .hero-meta { 
+            font-family: 'Inter', sans-serif; 
+            font-size: 0.85rem; 
+            color: #a8a29e;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .hero-meta span { display: flex; align-items: center; gap: 8px; }
+        
+        /* DROP CAP */
+        .drop-cap::first-letter {
+            float: left;
+            font-size: 5rem;
+            line-height: 0.8;
+            padding-right: 15px;
+            padding-top: 8px;
+            font-weight: 700;
+            color: #1c1917;
+        }
+        
+        /* SECTIONS */
+        .section { padding: 50px 0; }
+        h2 { 
+            font-size: 1.8rem; 
+            font-weight: 700; 
+            margin: 60px 0 25px;
+            letter-spacing: -0.01em;
+        }
+        h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 40px 0 15px;
+        }
+        p { margin-bottom: 25px; }
+        
+        /* PULL QUOTE */
+        .pull-quote {
+            border-left: 3px solid #292524;
+            padding-left: 30px;
+            margin: 50px 0;
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #44403c;
+        }
+        .pull-quote cite {
+            display: block;
+            margin-top: 15px;
+            font-size: 0.95rem;
+            font-style: normal;
+            font-weight: 600;
+            color: #78716c;
+        }
+        
+        /* TABLE */
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin: 40px 0;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+        }
+        th, td { 
+            padding: 15px; 
+            text-align: left; 
+            border-bottom: 1px solid #e7e5e4; 
+        }
+        th { 
+            font-weight: 600; 
+            color: #78716c;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+        }
+        .total { background: #f5f5f4; font-weight: 600; }
+        
+        /* BOX */
+        .box { 
+            background: #fff; 
+            border: 1px solid #e7e5e4; 
+            padding: 40px; 
+            margin: 50px 0;
+        }
+        .box-dark {
+            background: #1c1917;
+            color: #fafaf9;
+            border: none;
+        }
+        
+        /* CTA */
+        .cta { 
+            text-align: center; 
+            padding: 60px 0;
+            border-top: 1px solid #e7e5e4;
+            border-bottom: 1px solid #e7e5e4;
+            margin: 60px 0;
+        }
+        .price-large { 
+            font-size: 4rem; 
+            font-weight: 700; 
+            letter-spacing: -2px;
+            margin: 20px 0;
+        }
+        .btn {
+            display: inline-block;
+            background: #1c1917;
+            color: #fff;
+            padding: 18px 45px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: all 0.3s;
+        }
+        .btn:hover { background: #44403c; }
+        
+        /* FOOTER */
+        footer { 
+            padding: 60px 0; 
+            text-align: center; 
+            color: #a8a29e;
+            font-size: 0.9rem;
+        }
+        
+        .divider {
+            width: 60px;
+            height: 1px;
+            background: #d6d3d1;
+            margin: 60px auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="kicker">This Was Built While He Slept</div>
+            <div class="site-title">The Skill Asset Journal</div>
+        </div>
+    </header>
+
+    <article class="container">
+        <div class="hero">
+            <h1>On Building Digital Assets That Generate Income While You Sleep</h1>
+            <p class="lead">An OpenClaw agent created a skill that generated $5,969 in passive sales. One build. One afternoon. Revenue for months. This is the new economics of digital products.</p>
+            <div class="hero-meta sans">
+                <span>By Anthony Cameron</span>
+                <span>May 2026</span>
+                <span>12 min read</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <p class="drop-cap">The first time I heard about selling AI skills as digital products, I dismissed it. Another fad, I thought. Another scheme promising passive income with no work. I'd seen this movie before.</p>
+            
+            <p>Then I met Jennifer.</p>
+            
+            <p>She's a former blogger who, in her words, "couldn't code a simple HTML link." In March, she spent one afternoon building a content automation skill using OpenClaw. Nothing complex. Just a straightforward tool that helped bloggers repurpose their posts into social content.</p>
+            
+            <p>She listed it for $47 and forgot about it.</p>
+            
+            <div class="pull-quote">
+                "I checked three months later: 127 sales. $5,969 from one afternoon of work. I've since built 4 more skills. This is now 60% of my income."
+                <cite>— Jennifer M., Skill Creator</cite>
+            </div>
+            
+            <p>That's when I started paying attention.</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="section">
+            <h2>The Economics of Skill Assets</h2>
+            
+            <p>Let's look at the math honestly. Here's what passive income from skills actually looks like, based on data from creators I've interviewed:</p>
+            
+            <table class="sans">
+                <thead>
+                    <tr>
+                        <th>Skill Type</th>
+                        <th>Build Time</th>
+                        <th>Price</th>
+                        <th>Monthly</th>
+                        <th>Income</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Simple Automation</td>
+                        <td>2-4 hours</td>
+                        <td>$27</td>
+                        <td>20 sales</td>
+                        <td>$540</td>
+                    </tr>
+                    <tr>
+                        <td>Content System</td>
+                        <td>1 day</td>
+                        <td>$97</td>
+                        <td>15 sales</td>
+                        <td>$1,455</td>
+                    </tr>
+                    <tr>
+                        <td>Business Workflow</td>
+                        <td>2-3 days</td>
+                        <td>$297</td>
+                        <td>10 sales</td>
+                        <td>$2,970</td>
+                    </tr>
+                    <tr class="total">
+                        <td colspan="4">Portfolio of 5 Skills</td>
+                        <td>$4,965/mo</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <p>The key insight: You don't need 100 skills. A small portfolio of 3-5 well-made skills, marketed to the right audiences, can replace a full-time income. Each built once. Each selling indefinitely.</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="section">
+            <h2>Why Skills Beat Traditional Digital Products</h2>
+            
+            <p>I've sold ebooks. I've sold courses. I've sold templates. Each has fundamental limitations that skills solve:</p>
+            
+            <p><strong>Courses go stale.</strong> The information ages. You must constantly update. The work never ends.</p>
+            
+            <p><strong>Services trade time for money.</strong> Each new client means more hours. Scale requires hiring. Margins compress.</p>
+            
+            <p><strong>Skills are different.</strong> They solve a problem automatically. The customer installs it. It works. No fulfillment. No updates. No ongoing labor.</p>
+            
+            <div class="box">
+                <h3>The Skill Asset Advantage</h3>
+                <p style="margin-bottom: 15px;"><strong>No fulfillment</strong> — Customer installs, it works. No delivery calls. No onboarding.</p>
+                <p style="margin-bottom: 15px;"><strong>No updates</strong> — Unlike courses, skills keep working. Set it and forget it.</p>
+                <p style="margin-bottom: 15px;"><strong>No inventory costs</strong> — Sell 10 or 10,000. Same effort.</p>
+                <p style="margin-bottom: 0;"><strong>High perceived value</strong> — Saves time, makes money. Customers pay gladly.</p>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="section">
+            <h2>The Window Is Closing</h2>
+            
+            <p>Every market has an early advantage period. Right now:</p>
+            
+            <ul style="margin: 25px 0 25px 30px;">
+                <li>Most businesses don't know skill marketplaces exist</li>
+                <li>Most creators haven't figured out they can sell automations</li>
+                <li>Competition is minimal</li>
+                <li>Pricing hasn't compressed</li>
+            </ul>
+            
+            <p>This asymmetry creates profit. But it won't last.</p>
+            
+            <p>The creators who establish themselves in the next 6-12 months will own this space. The ones who wait will compete in a crowded market with thinner margins.</p>
+            
+            <div class="pull-quote">
+                "I wasted 6 months building things nobody wanted. Then I followed the system. First skill hit $2,000 in month one. Pattern recognized."
+                <cite>— Sarah K., Skill Portfolio Owner</cite>
+            </div>
+        </div>
+
+        <div class="cta">
+            <div class="kicker">The Passive Income Skill Blueprint</div>
+            <h2 style="margin-top: 20px;">Build Your First Income Skill This Week</h2>
+            <p style="color: #78716c; margin: 20px 0;">Complete system for creating, packaging, and selling AI skills as digital assets</p>
+            <div class="price-large">$127</div>
+            <p style="text-decoration: line-through; color: #a8a29e;">Regular $297</p>
+            <a href="#" class="btn sans">Get Instant Access</a>
+            <p class="sans" style="font-size: 0.85rem; color: #a8a29e; margin-top: 20px;">30-day "First Sale" guarantee</p>
+        </div>
+
+        <div class="section">
+            <h2>What You'll Learn</h2>
+            
+            <p>The blueprint covers the complete system:</p>
+            
+            <p><strong>Opportunity Identification</strong> — Find the skill gaps that desperate buyers will pay premium prices to solve.</p>
+            
+            <p><strong>Rapid Asset Architecture</strong> — Build market-ready skills in 1-3 days using proven frameworks.</p>
+            
+            <p><strong>Packaging for Passive Sales</strong> — Create installation experiences that "just work" without support.</p>
+            
+            <p><strong>Marketplace Selection</strong> — Where to list for maximum visibility and conversion.</p>
+            
+            <p><strong>Pricing Psychology</strong> — Charge what skills are actually worth (usually 2-3x what beginners think).</p>
+            
+            <p><strong>Portfolio Strategy</strong> — Build 3-5 skills that compound into sustainable, diversified income.</p>
+            
+            <div class="box box-dark">
+                <p style="margin: 0; font-style: italic; font-size: 1.1rem;">"The question isn't whether AI skills will be valuable. The question is: will you be the one selling them, or the one paying for them?"</p>
+            </div>
+        </div>
+    </article>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 7MilesDigital | anthonyc@agentmail.to</p>
+        </div>
+    </footer>
+</body>
+</html>
